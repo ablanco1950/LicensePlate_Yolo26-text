@@ -1,4 +1,4 @@
-# LicensePlate_Yolo26-txt
+# LicensePlate_Yolo26-text
 License plate recognition test using Yolo26-text
 
 INSTALLATION:
